@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kuliner Nusantara</title>
+  <link rel="stylesheet" href="makanan.css">
+</head>
+<body>
+  <header>
+    <h1>🍴 Kuliner Nusantara</h1>
+    <p>Klik gambar makanan untuk melihat penjelasan & resep.</p>
+  </header>
+
+  <!-- Makanan Berat -->
+  <section>
+    <h2>🥘 Makanan Berat</h2>
+    <div class="gallery">
+      <!-- Nasi Goreng -->
+      <div class="card">
+        <img src="https://i.ibb.co/8jzpgdL/nasi-goreng.jpg" alt="Nasi Goreng" onclick="openModal('nasi')">
+        <h3>Nasi Goreng</h3>
+      </div>
+
+      <!-- Sate Ayam -->
+      <div class="card">
+        <img src="https://i.ibb.co/PM1Qkdp/sate.jpg" alt="Sate Ayam" onclick="openModal('sate')">
+        <h3>Sate Ayam</h3>
+      </div>
+
+      <!-- Rendang -->
+      <div class="card">
+        <img src="https://i.ibb.co/VC6FF2M/rendang.jpg" alt="Rendang" onclick="openModal('rendang')">
+        <h3>Rendang</h3>
+      </div>
+
+      <!-- Soto Ayam -->
+      <div class="card">
+        <img src="https://i.ibb.co/6vbbkW5/soto.jpg" alt="Soto Ayam" onclick="openModal('soto')">
+        <h3>Soto Ayam</h3>
+      </div>
+
+      <!-- Bakso -->
+      <div class="card">
+        <img src="https://i.ibb.co/gz4ccrj/bakso.jpg" alt="Bakso" onclick="openModal('bakso')">
+        <h3>Bakso</h3>
+      </div>
+
+      <!-- Gado-Gado -->
+      <div class="card">
+        <img src="https://i.ibb.co/F3RpRzX/gado-gado.jpg" alt="Gado-Gado" onclick="openModal('gado')">
+        <h3>Gado-Gado</h3>
+      </div>
+
+      <!-- Ayam Goreng -->
+      <div class="card">
+        <img src="https://i.ibb.co/jZbsHq9/ayam-goreng.jpg" alt="Ayam Goreng" onclick="openModal('ayamgoreng')">
+        <h3>Ayam Goreng</h3>
+      </div>
+
+      <!-- Pecel Lele -->
+      <div class="card">
+        <img src="https://i.ibb.co/nmSY2r1/pecel-lele.jpg" alt="Pecel Lele" onclick="openModal('pecel')">
+        <h3>Pecel Lele</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- Makanan Ringan -->
+  <section>
+    <h2>🍩 Makanan Ringan</h2>
+    <div class="gallery">
+      <!-- Martabak Manis -->
+      <div class="card">
+        <img src="https://i.ibb.co/DLQWThV/martabak.jpg" alt="Martabak Manis" onclick="openModal('martabak')">
+        <h3>Martabak Manis</h3>
+      </div>
+
+      <!-- Pisang Goreng -->
+      <div class="card">
+        <img src="https://i.ibb.co/jVx9rHw/pisang-goreng.jpg" alt="Pisang Goreng" onclick="openModal('pisang')">
+        <h3>Pisang Goreng</h3>
+      </div>
+
+      <!-- Klepon -->
+      <div class="card">
+        <img src="https://i.ibb.co/RhdcXKj/klepon.jpg" alt="Klepon" onclick="openModal('klepon')">
+        <h3>Klepon</h3>
+      </div>
+
+      <!-- Cireng -->
+      <div class="card">
+        <img src="https://i.ibb.co/LdGqCjV/cireng.jpg" alt="Cireng" onclick="openModal('cireng')">
+        <h3>Cireng</h3>
+      </div>
+
+      <!-- Bakwan -->
+      <div class="card">
+        <img src="https://i.ibb.co/VxgZzfs/bakwan.jpg" alt="Bakwan" onclick="openModal('bakwan')">
+        <h3>Bakwan</h3>
+      </div>
+
+      <!-- Serabi -->
+      <div class="card">
+        <img src="https://i.ibb.co/NjDrkjD/serabi.jpg" alt="Serabi" onclick="openModal('serabi')">
+        <h3>Serabi</h3>
+      </div>
+
+      <!-- Rujak Buah -->
+      <div class="card">
+        <img src="https://i.ibb.co/tKCPjtv/rujak.jpg" alt="Rujak Buah" onclick="openModal('rujak')">
+        <h3>Rujak Buah</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- === Modal contoh (Nasi Goreng) === -->
+  <div class="modal" id="nasi">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('nasi')">&times;</span>
+      <h2>Nasi Goreng</h2>
+      <p>Nasi goreng adalah hidangan khas Indonesia yang gurih dan lezat.</p>
+      <h3>Bahan:</h3>
+      <ul>
+        <li>2 piring nasi putih</li>
+        <li>2 butir telur</li>
+        <li>2 sdm kecap manis</li>
+        <li>Bawang putih, garam, merica</li>
+      </ul>
+      <h3>Cara Membuat:</h3>
+      <ol>
+        <li>Tumis bawang putih hingga harum.</li>
+        <li>Masukkan telur, orak-arik.</li>
+        <li>Tambahkan nasi, kecap, garam, dan merica.</li>
+        <li>Aduk rata lalu sajikan.</li>
+      </ol>
+    </div>
+  </div>
+
+  <!-- kamu bisa duplikat modal ini untuk semua makanan lain -->
+
+  <script>
+    function openModal(id) {
+      document.getElementById(id).style.display = "block";
+    }
+    function closeModal(id) {
+      document.getElementById(id).style.display = "none";
+    }
+  </script>
+</body>
+</html>
